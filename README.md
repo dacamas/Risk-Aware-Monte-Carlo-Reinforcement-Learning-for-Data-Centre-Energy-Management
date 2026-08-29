@@ -1,0 +1,2 @@
+# Risk-Aware-Monte-Carlo-Reinforcement-Learning-for-Data-Centre-Energy-Management
+This is a simulation study. Every signal in this project — workload, electricity prices, grid carbon intensity, solar output, weather — is generated programmatically. No real data centre, electricity market or power grid was measured. The results describe behaviour inside this simulator and are not evidence of real-world energy or carbon savings.
